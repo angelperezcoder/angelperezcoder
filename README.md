@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hello! 👋 I'm Angel Perez
 
-<!--
-**angelperezcoder/angelperezcoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!  
+I'm passionate about technology, continuous learning, and building innovative solutions. 🚀
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Technologies & Interests
+
+Currently working with and learning about:
+
+- 💻 **Languages:** Python, C++  
+- 🌐 **Web Development:** HTML  
+- 🧩 **Databases:** MySQL  
+- 🤖 **Interests:** Artificial Intelligence, Programming, Cybersecurity
+
+---
+
+## 🎯 Academic & Professional Goals
+
+- Gain experience in professional software development.  
+- Contribute to **open-source projects** and learn from the community.  
+- Develop personal projects that combine **AI and web development**.  
+- Keep improving my skills in **best practices and teamwork**.
+
+---
+
+## 📫 How to Reach Me
+
+- 📧 **Email:** [urielangelpv@gmail.com](mailto:urielangelpv@gmail.com)  
+- 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://www.linkedin.com/in/your-profile/)  
+
+---
+
+⭐ *Thanks for visiting my profile! If you’d like to collaborate or exchange ideas, feel free to reach out.* 😄
+
+
+
+
+
